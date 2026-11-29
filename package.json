@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --outfile=dist/index.js --format-iife --target=es2015",
+    "dev": "npm run build -- --watch"
+  }
+}
